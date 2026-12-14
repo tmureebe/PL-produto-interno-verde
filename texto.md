@@ -2,8 +2,6 @@
 
 **PROJETO DE LEI Nº _____, DE 2026**
 
-Minuta cidadã de autoria de Thiago Carrijo
-
 Altera a Lei nº 13.493, de 17 de outubro de 2017, para tornar obrigatórios o cálculo e a divulgação anual do Produto Interno Verde (PIV).
 
 O Congresso Nacional decreta:

@@ -1,43 +1,33 @@
-# Modelo de proposição legislativa cidadã
+# Cálculo e divulgação anual do Produto Interno Verde
 
-A [**Engenharia Legislativa Aberta**](https://tmureebe.github.io/catalogo-legislativo-brasil/) é uma iniciativa cidadã para escrever, discutir e aperfeiçoar propostas legislativas em público. Qualquer pessoa ou grupo pode usar este modelo para publicar uma **minuta** (uma versão preliminar do texto legislativo) e convidar outras pessoas a revisá-la.
+Altera a Lei nº 13.493, de 17 de outubro de 2017, para tornar obrigatórios o cálculo e a divulgação anual do Produto Interno Verde (PIV).
 
-Você mantém **uma proposta por repositório** na sua conta do GitHub. Ali ficam o texto, o histórico das versões e as discussões. Você decide quais sugestões incorporar.
+| Campo | Informação |
+| --- | --- |
+| Autoria | Thiago Carrijo |
+| Tema | Meio ambiente |
+| Tipo | Projeto de lei |
+| Esfera | Federal |
+| Situação | Em consulta |
+| Localidade | Brasil (âmbito nacional) |
 
-Para que os leitores encontrem propostas de diferentes autores em uma só busca, o **Catálogo Legislativo Brasil** reúne as fichas das minutas e aponta para o texto integral em cada repositório. A participação no catálogo é opcional.
+## Por que esta proposta foi criada
 
-**[Criar minha primeira proposta pelo navegador](docs/guia.md)** · [Pesquisar propostas no catálogo](https://tmureebe.github.io/catalogo-legislativo-brasil/#consulta)
+O PIB pode crescer enquanto se esgotam recursos naturais. A [Lei nº 13.493/2017](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13493.htm) já prevê um indicador que considere o patrimônio ecológico nacional, mas condiciona a frequência anual à possibilidade de divulgação e deixa em aberto a data de início. Sem uma série regular, a sociedade e o Congresso têm dificuldade para acompanhar esse aspecto do crescimento econômico.
 
-## Como a colaboração funciona na prática
+## O que a proposta prevê
 
-Na [minuta de exemplo](texto.md), o art. 1º propõe que o município divulgue os horários e serviços das bibliotecas públicas. Imagine que uma moradora queira saber onde consultar essas informações.
+- O órgão federal que calcula o PIB deverá calcular e divulgar o PIV todos os anos.
+- A primeira divulgação deverá ocorrer em até três anos da publicação da nova lei. O prazo permite testar o cálculo com dados disponíveis e discutir a metodologia.
+- O órgão responsável mantém a escolha dos métodos e das fontes, observadas as regras de comparabilidade e discussão pública já previstas em lei.
 
-- Em **Issues**, ela pode abrir uma discussão sobre os canais de divulgação.
-- Em uma **pull request**, pode sugerir que o artigo especifique “no site da prefeitura e na entrada de cada biblioteca”. Se a sugestão for aceita, qualquer pessoa poderá comparar a nova redação com a anterior no histórico.
-- Com **Fork**, ela pode criar uma cópia vinculada à original e desenvolver uma alternativa. Essa versão também pode ter uma entrada própria no catálogo.
+## Texto e participação
 
-## Como publicar sua proposta
+- [Leia o texto integral e a justificação](texto.md).
+- [Baixe a versão integral em PDF](texto.pdf).
+- [Consulte a ficha da proposição](proposicao.json).
+- Use a aba **Issues** para comentar ou perguntar. Para sugerir uma redação, envie uma **Pull request**.
 
-1. Selecione **Use this template → Create a new repository** e crie um repositório público na sua conta.
-2. Na sua cópia, substitua o exemplo em [`texto.md`](texto.md) pelo título, pelos artigos e pela justificação da sua proposta.
-3. No [gerador de fichas](https://tmureebe.github.io/catalogo-legislativo-brasil/gerador.html), preencha ou importe o título, a ementa (resumo da medida), a autoria, o tema, o tipo, a esfera e a situação. Substitua a ficha de exemplo em [`proposicao.json`](proposicao.json) pela ficha gerada, mantendo o arquivo ao lado de `texto.md` na raiz do repositório.
-4. Use [`README.modelo.md`](README.modelo.md) para substituir este `README.md` por uma apresentação do problema e das medidas que você propõe.
-5. Confira a validação em **Actions → Validar proposição**. Para participar do catálogo, adicione o tópico `proposicao-legislativa-br` em **About → Topics**.
+Esta é uma minuta cidadã em consulta pública. Antes do protocolo parlamentar, é preciso instruir a análise fiscal com dados de custo e capacidade operacional, verificar a lei de diretrizes orçamentárias aplicável e reunir a transcrição da legislação citada, conforme os [arts. 111 e 112 do Regimento Interno da Câmara](https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view#page=69).
 
-O [guia ilustrado](docs/guia.md) detalha cada etapa. Cada *commit* registra uma versão que você pode consultar em **History**.
-
-## Como o catálogo reúne as propostas
-
-O catálogo procura periodicamente repositórios públicos com o tópico e verifica os arquivos segundo [critérios técnicos públicos](https://tmureebe.github.io/catalogo-legislativo-brasil/criterios.html), sem avaliar o mérito político da proposta. Após a indexação pelo GitHub e a coleta, a ficha pode ser encontrada por tema, tipo, esfera, autoria e situação. O resultado leva à versão exata do texto consultada no seu repositório.
-
-Para sair do catálogo, remova o tópico. A mudança aparece após a atualização do índice e o texto continua no seu repositório. O [código do catálogo](https://github.com/tmureebe/catalogo-legislativo-brasil) é aberto, o que permite criar catálogos independentes a partir das mesmas propostas.
-
-**A inclusão no catálogo não inicia a tramitação legislativa.** A autoria e a situação são autodeclaradas. A apresentação formal da proposta segue as regras da casa legislativa competente.
-
-## Validação e licença
-
-O arquivo [`schema.json`](schema.json) define os campos e valores aceitos na versão 1 da ficha. Compare a [ficha do projeto de lei sobre bibliotecas](proposicao.json) com a [ficha de uma proposta de emenda à Constituição (PEC)](docs/exemplo-pec.json). O validador também aceita a denominação “Proposta de emenda” usada nas fichas antigas de PEC.
-
-Para executar a mesma verificação do GitHub Actions no seu computador, rode `python3 validar.py` na pasta do repositório.
-
-O material do modelo usa a licença [Apache 2.0](LICENSE). Ao criar sua própria proposição, identifique a licença que deseja aplicar ao seu texto.
+**Licença da proposição** — [Apache 2.0](LICENSE).

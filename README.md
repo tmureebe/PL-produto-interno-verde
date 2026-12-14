@@ -1,6 +1,6 @@
 # Cálculo e divulgação anual do Produto Interno Verde
 
-Altera a Lei nº 13.493, de 17 de outubro de 2017, para tornar obrigatórios o cálculo e a divulgação anual do Produto Interno Verde (PIV).
+Este reposítório contém uma proposta de Projeto de Lei (PL) que altera a Lei nº 13.493, de 17 de outubro de 2017, para tornar obrigatórios o cálculo e a divulgação anual do Produto Interno Verde (PIV).
 
 | Campo | Informação |
 | --- | --- |

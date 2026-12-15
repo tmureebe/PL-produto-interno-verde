@@ -20,7 +20,7 @@ Em 2017, o Congresso Nacional decidiu que o Brasil deveria divulgar, ao lado do 
 
 A ressalva “se possível” surgiu na Câmara para dar tempo à elaboração de um cálculo novo. Sem prazo definido, uma cautela inicial tornou-se permanente. Este projeto concede até três anos para a primeira publicação e torna obrigatórios, a partir daí, o cálculo e a divulgação anuais.[^2]
 
-O petróleo ilustra por que essa informação faz falta. Cada barril extraído contribui para a produção de hoje e reduz o volume que resta na jazida para o futuro. Como o PIB registra a produção sem descontar essa perda, a economia pode crescer enquanto diminui a riqueza natural do país.[^3]
+O petróleo ilustra porque essa informação faz falta. Cada barril extraído contribui para a produção de hoje e reduz o volume que resta na jazida para o futuro. Como o PIB registra a produção sem descontar essa perda, a economia pode crescer enquanto diminui a riqueza natural do país.[^3]
 
 Ao considerar o patrimônio natural, o PIV ajudará a avaliar se o crescimento depende cada vez mais de recursos que se esgotam. Um resultado isolado não revela essa tendência. Acompanhar sua evolução interessa diretamente ao Congresso quando discute, por exemplo, como aplicar os royalties do petróleo para criar outras fontes de emprego e renda nas regiões produtoras.
 
@@ -36,7 +36,6 @@ Sem criar órgãos, impor metas ambientais ou restringir atividades econômicas,
 
 Sala das Sessões, em _____ de ____________________ de 2026.
 
-Thiago Carrijo
 
 [^1]: Brasil. [Lei nº 13.493, de 17 de outubro de 2017](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13493.htm), arts. 1º a 3º. Diário Oficial da União, seção 1, 18 out. 2017, p. 1. Banco de Iniciativas. [Produto Interno Verde (PIV) e o Sistema de Contas Econômicas Ambientais](https://www.banconovaeconomia.org/pt/iniciativas/produto-interno-verde-e-o-sistema), consulta em 14 dez. 2026.
 

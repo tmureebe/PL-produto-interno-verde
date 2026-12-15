@@ -1,6 +1,6 @@
 # Cálculo e divulgação anual do Produto Interno Verde
 
-Este reposítório contém uma proposta de Projeto de Lei (PL) que altera a Lei nº 13.493, de 17 de outubro de 2017, para tornar obrigatórios o cálculo e a divulgação anual do Produto Interno Verde (PIV).
+Este repositório contém uma proposta de Projeto de Lei (PL) que altera a Lei nº 13.493, de 17 de outubro de 2017, para tornar obrigatórios o cálculo e a divulgação anual do Produto Interno Verde (PIV).
 
 | Campo | Informação |
 | --- | --- |
@@ -13,7 +13,7 @@ Este reposítório contém uma proposta de Projeto de Lei (PL) que altera a Lei 
 
 ## Por que esta proposta foi criada
 
-O PIB pode crescer enquanto se esgotam recursos naturais. A [Lei nº 13.493/2017](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13493.htm) já prevê um indicador que considere o patrimônio ecológico nacional, mas condiciona a frequência anual à possibilidade de divulgação e deixa em aberto a data de início. Sem uma série regular, a sociedade e o Congresso têm dificuldade para acompanhar esse aspecto do crescimento econômico.
+O PIB pode crescer enquanto se esgotam recursos naturais. A [Lei nº 13.493/2017](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13493.htm) já prevê um indicador que considere o patrimônio ecológico nacional, mas condiciona a frequência anual à possibilidade de divulgação e deixa em aberto a data de início. Sem resultados anuais, fica mais difícil avaliar se a economia depende cada vez mais de recursos que se esgotam.
 
 ## O que a proposta prevê
 
@@ -28,6 +28,6 @@ O PIB pode crescer enquanto se esgotam recursos naturais. A [Lei nº 13.493/2017
 - [Consulte a ficha da proposição](proposicao.json).
 - Use a aba **Issues** para comentar ou perguntar. Para sugerir uma redação, envie uma **Pull request**.
 
-Esta é uma minuta cidadã em consulta pública. Antes do protocolo parlamentar, é preciso instruir a análise fiscal com dados de custo e capacidade operacional, verificar a lei de diretrizes orçamentárias aplicável e reunir a transcrição da legislação citada, conforme os [arts. 111 e 112 do Regimento Interno da Câmara](https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view#page=69).
+Esta é uma minuta cidadã em consulta pública. Antes da apresentação formal, é preciso instruir a análise fiscal com dados de custo e capacidade operacional, verificar a lei de diretrizes orçamentárias aplicável e reunir a transcrição da legislação citada, conforme os [arts. 111 e 112 do Regimento Interno](https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view#page=69).
 
 **Licença da proposição** — [Apache 2.0](LICENSE).

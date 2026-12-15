@@ -16,30 +16,29 @@ O Congresso Nacional decreta:
 
 ## Justificação
 
-Em 2017, o Congresso Nacional decidiu que o Brasil deveria divulgar, ao lado do Produto Interno Bruto (PIB), o Produto Interno Verde (PIV). Mais de nove anos depois, ainda não dispomos de uma série anual do PIV. A lei não fixou prazo para a primeira publicação e, ao prever a divulgação “se possível anualmente”, deixou incerta a frequência das atualizações.[^1]
+Desde 2017, a lei brasileira prevê a divulgação do Produto Interno Verde (PIV) ao lado do Produto Interno Bruto (PIB). Mais de nove anos depois, ainda não há uma série anual do PIV disponível ao público. A lei não fixou prazo para a primeira publicação e, ao prever a divulgação “se possível anualmente”, deixou incerta a frequência das atualizações.[^1]
 
-A ressalva “se possível” surgiu na Câmara para dar tempo à elaboração de um cálculo novo. Sem prazo definido, uma cautela inicial tornou-se permanente. Este projeto concede até três anos para a primeira publicação e torna obrigatórios, a partir daí, o cálculo e a divulgação anuais.[^2]
+A ressalva “se possível” buscava dar tempo à elaboração de um cálculo novo. Sem prazo definido, uma cautela inicial tornou-se permanente. O projeto concede até três anos para a primeira publicação e torna obrigatórios, a partir daí, o cálculo e a divulgação anuais.[^2]
 
-O petróleo ilustra porque essa informação faz falta. Cada barril extraído contribui para a produção de hoje e reduz o volume que resta na jazida para o futuro. Como o PIB registra a produção sem descontar essa perda, a economia pode crescer enquanto diminui a riqueza natural do país.[^3]
+A extração de petróleo ilustra a importância dessa informação. Cada barril extraído contribui para a produção de hoje e reduz o volume que resta na jazida para o futuro. Como o PIB registra a produção sem descontar essa perda, a economia pode crescer enquanto diminui a riqueza natural do país.[^3]
 
-Ao considerar o patrimônio natural, o PIV ajudará a avaliar se o crescimento depende cada vez mais de recursos que se esgotam. Um resultado isolado não revela essa tendência. Acompanhar sua evolução interessa diretamente ao Congresso quando discute, por exemplo, como aplicar os royalties do petróleo para criar outras fontes de emprego e renda nas regiões produtoras.
+Ao considerar o patrimônio natural, o PIV ajudará a avaliar se o crescimento depende cada vez mais de recursos que se esgotam. Acompanhar essa tendência pode orientar decisões de longo prazo. Nas regiões produtoras de petróleo, por exemplo, uma dessas decisões é como aplicar os royalties para que haja outras fontes de emprego e renda quando a extração diminuir.
 
-Produzir essa informação exige reunir dados de diferentes instituições. Em 2025, o Tribunal de Contas da União apontou falhas na coordenação desse trabalho e deu aos responsáveis noventa dias para apresentar um plano de ação. A data da primeira divulgação do PIV continuou em aberto.[^4]
+O cálculo do PIV exige reunir dados de diferentes instituições. Em 2025, o Tribunal de Contas da União apontou falhas na coordenação desse trabalho e deu aos responsáveis noventa dias para apresentar um plano de ação. A data da primeira divulgação do PIV continuou em aberto.[^4]
 
-O prazo de três anos leva em conta essas dificuldades e os avanços do Instituto Brasileiro de Geografia e Estatística (IBGE), que já produz as contas econômicas ambientais da água. Nesse período, a equipe poderá integrar os dados disponíveis, testar o cálculo e discutir o método com a sociedade. A primeira estimativa poderá abranger os recursos que já se conseguem avaliar com segurança, sem esperar por um inventário completo do patrimônio natural brasileiro.[^5]
+O prazo de três anos leva em conta essas dificuldades e os avanços do Instituto Brasileiro de Geografia e Estatística (IBGE), que já produz as contas econômicas ambientais da água. Nesse período, a equipe poderá integrar os dados, testar o cálculo e discutir o método com a sociedade. A primeira estimativa poderá abranger os recursos para os quais já existam informações confiáveis, sem esperar por um inventário completo do patrimônio natural brasileiro.[^5]
 
-O México já publica anualmente uma estimativa dos custos ambientais da produção. Em 2025, segundo o instituto de estatística mexicano, o esgotamento de recursos naturais e a degradação ambiental custaram ao país o equivalente a 4,3% do PIB. O Brasil pode seguir o exemplo de divulgação regular com um método próprio.[^6]
+O México já divulga anualmente uma estimativa dos custos ambientais da produção. Em 2025, segundo o instituto de estatística mexicano, o esgotamento de recursos naturais e a degradação ambiental custaram ao país o equivalente a 4,3% do PIB. O Brasil pode adotar a mesma frequência de divulgação e definir seu próprio método de cálculo.[^6]
 
-Como a proposta aperfeiçoa uma obrigação existente e preserva as atribuições e a autonomia técnica do órgão responsável, entendemos que a iniciativa parlamentar é cabível. Cabe apurar os eventuais custos adicionais e, se houver criação ou alteração de despesa obrigatória, apresentar a estimativa de impacto orçamentário e financeiro.[^7]
+A proposta preserva as atribuições e a autonomia técnica do órgão responsável. Como a publicação anual pode exigir recursos adicionais, cabe apurar os custos e, se houver criação ou alteração de despesa obrigatória, apresentar a estimativa de impacto orçamentário e financeiro.[^7]
 
-Sem criar órgãos, impor metas ambientais ou restringir atividades econômicas, o projeto permite que qualquer cidadão acompanhe o cumprimento da lei. O Congresso já decidiu que essa informação deve ser pública. Cabe agora garantir que chegue à sociedade todos os anos. Por essas razões, pedimos o apoio dos Parlamentares à aprovação do projeto.
+O projeto não cria órgãos nem impõe metas ambientais ou restrições à atividade econômica. Ao assegurar a publicação anual do PIV, dá à sociedade condições de avaliar se o país está conseguindo produzir mais sem comprometer os recursos de que dependerá no futuro.
 
 Sala das Sessões, em _____ de ____________________ de 2026.
 
-
 [^1]: Brasil. [Lei nº 13.493, de 17 de outubro de 2017](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13493.htm), arts. 1º a 3º. Diário Oficial da União, seção 1, 18 out. 2017, p. 1. Banco de Iniciativas. [Produto Interno Verde (PIV) e o Sistema de Contas Econômicas Ambientais](https://www.banconovaeconomia.org/pt/iniciativas/produto-interno-verde-e-o-sistema), consulta em 14 dez. 2026.
 
-[^2]: Câmara dos Deputados. Comissão de Meio Ambiente e Desenvolvimento Sustentável. [Parecer sobre o PL nº 2.900/2011](https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1008993&filename=Tramitacao-21-PL-2900-2011), relatora Deputada Rebecca Garcia, 2012, p. 7–9, Emenda Aditiva nº 1.
+[^2]: Comissão de Meio Ambiente e Desenvolvimento Sustentável. [Parecer sobre o PL nº 2.900/2011](https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1008993&filename=Tramitacao-21-PL-2900-2011), 2012, p. 7–9, Emenda Aditiva nº 1.
 
 [^3]: Nações Unidas et al. [System of National Accounts 2025](https://unstats.un.org/unsd/nationalaccount/docs/2025_SNA_Pre-edit.pdf), versão pré-editorial, §§ 1.39–1.42.
 

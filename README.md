@@ -30,4 +30,7 @@ O PIB pode crescer enquanto se esgotam recursos naturais. A [Lei nº 13.493/2017
 
 Esta é uma minuta cidadã em consulta pública. Antes da apresentação formal, é preciso instruir a análise fiscal com dados de custo e capacidade operacional, verificar a lei de diretrizes orçamentárias aplicável e reunir a transcrição da legislação citada, conforme os [arts. 111 e 112 do Regimento Interno](https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados/arquivos-1/RICDatualizadoatRCD342026.pdf/view#page=69).
 
-**Licença da proposição** — [Apache 2.0](LICENSE).
+## Licença
+
+- **Textos:** A minuta, sua justificação e este README estão sob a licença [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](LICENSE-CC-BY-4.0.txt). Você pode copiar, divulgar e adaptar, inclusive para apresentar a proposta, desde que cite a autoria (Thiago Carrijo), inclua o link para a licença e indique se fez mudanças.
+- **Código e modelo:** O modelo do repositório e sua infraestrutura (código, esquema, guia de uso e exemplos) seguem a licença [Apache 2.0](LICENSE).

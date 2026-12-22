@@ -4,7 +4,7 @@ Este repositório contém uma proposta de Projeto de Lei (PL) que altera a Lei n
 
 | Campo | Informação |
 | --- | --- |
-| Autoria | Thiago Carrijo |
+| Autoria | Thiago M Carrijo |
 | Tema | Meio ambiente |
 | Tipo | Projeto de lei |
 | Esfera | Federal |
@@ -32,5 +32,5 @@ Esta é uma minuta cidadã em consulta pública. Antes da apresentação formal,
 
 ## Licença
 
-- **Textos:** A minuta, sua justificação e este README estão sob a licença [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](LICENSE-CC-BY-4.0.txt). Você pode copiar, divulgar e adaptar, inclusive para apresentar a proposta, desde que cite a autoria (Thiago Carrijo), inclua o link para a licença e indique se fez mudanças.
+- **Textos:** A minuta, sua justificação e este README estão sob a licença [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](LICENSE-CC-BY-4.0.txt). Você pode copiar, divulgar e adaptar, inclusive para apresentar a proposta, desde que cite a autoria (Thiago M Carrijo), inclua o link para a licença e indique se fez mudanças.
 - **Código e modelo:** O modelo do repositório e sua infraestrutura (código, esquema, guia de uso e exemplos) seguem a licença [Apache 2.0](LICENSE).
